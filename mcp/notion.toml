@@ -1,0 +1,6 @@
+name = "Notion"
+description = "Notion's official remote MCP server — search your workspace, read and create pages, and query or update databases."
+
+[transport]
+kind = "http"
+url = "https://mcp.notion.com/mcp"
