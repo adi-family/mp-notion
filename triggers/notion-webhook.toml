@@ -1,0 +1,11 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives Notion webhook deliveries, verifies X-Notion-Signature (HMAC-SHA256), handles verification_token handshakes, emits notion.<type> ADI events, and optionally launches an agent."
+enabled = false
+code_file = "notion-webhook.ts"
+
+[extra]
+webhook_secret_env = "NOTION_WEBHOOK_SECRET"
+agent = ""
+events = "page.created,comment.created"
+emit_events = "true"
